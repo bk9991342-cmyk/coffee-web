@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="CoffeeWeb - Fresh coffee, delicious drinks and premium coffee products.">
+
+    <title>CoffeeWeb | Coffee Shop</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header id="header">
+
+        <!-- Logo -->
+        <a href="#home" class="logo">
+            <img src="img/logo.png" alt="CoffeeWeb Logo">
+        </a>
+
+        <!-- Mobile Menu -->
+        <i class="bx bx-menu" id="menu-icon"></i>
+
+        <!-- Navigation -->
+        <nav>
+            <ul class="navbar">
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#products">Products</a>
+                </li>
+
+                <li>
+                    <a href="#customers">Customers</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Header Icons -->
+        <div class="header-icon">
+
+            <!-- Wishlist -->
+            <div class="icon-wrapper">
+                <i class="bx bx-heart" id="wishlist-icon"></i>
+                <span class="wishlist-count">0</span>
+            </div>
+
+            <!-- Cart -->
+            <div class="icon-wrapper">
+                <i class="bx bx-cart-alt" id="cart-icon"></i>
+                <span class="cart-count">0</span>
+            </div>
+
+            <!-- Search -->
+            <i class="bx bx-search" id="search-icon"></i>
+
+        </div>
+
+        <!-- Search Box -->
+        <div class="search-box">
+
+            <i class="bx bx-search search-input-icon"></i>
+
+            <input
+                type="search"
+                id="search"
+                placeholder="Search coffee..."
+                autocomplete="off">
+
+            <i class="bx bx-x" id="close-search"></i>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HOME
+    ========================== -->
+
+    <main>
+
+        <section class="home" id="home">
+
+            <div class="home-text">
+
+                <span class="home-subtitle">
+                    Welcome to CoffeeWeb
+                </span>
+
+                <h1>
+                    Start your day
+                    <br>
+                    with coffee
+                </h1>
+
+                <p>
+                    Discover premium coffee, delicious drinks and
+                    freshly roasted beans made for every coffee lover.
+                </p>
+
+                <a href="#products" class="btn">
+                    Shop Now
+                    <i class="bx bx-right-arrow-alt"></i>
+                </a>
+
+            </div>
+
+            <div class="home-img">
+
+                <img
+                    src="img/main.png"
+                    alt="Fresh coffee cup">
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+
+        <section class="about" id="about">
+
+            <div class="about-img">
+
+                <img
+                    src="img/about.jpg"
+                    alt="Coffee shop">
+
+            </div>
+
+            <div class="about-text">
+
+                <span class="section-subtitle">
+                    Our Story
+                </span>
+
+                <h2>
+                    Our History
+                </h2>
+
+                <p>
+                    CoffeeWeb started with a simple idea:
+                    create a place where everyone can enjoy
+                    delicious and freshly prepared coffee.
+                </p>
+
+                <p>
+                    We carefully select quality coffee beans
+                    and prepare every drink with passion and care.
+                </p>
+
+                <p>
+                    From classic espresso to refreshing cold
+                    coffee, we have something for every coffee lover.
+                </p>
+
+                <a href="#products" class="btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PRODUCTS
+        ========================== -->
+
+        <section class="products" id="products">
+
+            <div class="heading">
+
+                <span class="section-subtitle">
+                    Our Menu
+                </span>
+
+                <h2>
+                    Our Popular Products
+                </h2>
+
+            </div>
+
+
+            <!-- Category Buttons -->
+
+            <div class="category-buttons">
+
+                <button
+                    class="category-btn active"
+                    data-category="all">
+                    All
+                </button>
+
+                <button
+                    class="category-btn"
+                    data-category="coffee">
+                    Coffee
+                </button>
+
+                <button
+                    class="category-btn"
+                    data-category="cold-drink">
+                    Cold Drinks
+                </button>
+
+            </div>
+
+
+            <!-- No Products -->
+
+            <p class="no-products">
+                No products found.
+            </p>
+
+
+            <!-- Product Container -->
+
+            <div class="products-container">
+
+
+                <!-- Product 1 -->
+
+                <article
+                    class="product-card"
+                    data-id="1"
+                    data-category="coffee">
+
+                    <button
+                        class="wishlist-btn"
+                        aria-label="Add Americano to wishlist">
+
+                        <i class="bx bx-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="img/p1.png"
+                        alt="Americano Pure">
+
+                    <h3>
+                        Americano Pure
+                    </h3>
+
+                    <div class="rating">
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star-half"></i>
+                    </div>
+
+                    <div class="content">
+
+                        <span class="price">
+                            $25
+                        </span>
+
+                        <button class="add-cart">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 2 -->
+
+                <article
+                    class="product-card"
+                    data-id="2"
+                    data-category="coffee">
+
+                    <button
+                        class="wishlist-btn"
+                        aria-label="Add Espresso to wishlist">
+
+                        <i class="bx bx-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="img/p2.png"
+                        alt="Espresso">
+
+                    <h3>
+                        Espresso
+                    </h3>
+
+                    <div class="rating">
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                    </div>
+
+                    <div class="content">
+
+                        <span class="price">
+                            $20
+                        </span>
+
+                        <button class="add-cart">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 3 -->
+
+                <article
+                    class="product-card"
+                    data-id="3"
+                    data-category="coffee">
+
+                    <button
+                        class="wishlist-btn"
+                        aria-label="Add Cappuccino to wishlist">
+
+                        <i class="bx bx-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="img/p3.png"
+                        alt="Cappuccino">
+
+                    <h3>
+                        Cappuccino
+                    </h3>
+
+                    <div class="rating">
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star-half"></i>
+                    </div>
+
+                    <div class="content">
+
+                        <span class="price">
+                            $30
+                        </span>
+
+                        <button class="add-cart">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 4 -->
+
+                <article
+                    class="product-card"
+                    data-id="4"
+                    data-category="coffee">
+
+                    <button
+                        class="wishlist-btn"
+                        aria-label="Add Mocha to wishlist">
+
+                        <i class="bx bx-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="img/p4.png"
+                        alt="Mocha">
+
+                    <h3>
+                        Mocha
+                    </h3>
+
+                    <div class="rating">
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star-half"></i>
+                    </div>
+
+                    <div class="content">
+
+                        <span class="price">
+                            $28
+                        </span>
+
+                        <button class="add-cart">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 5 -->
+
+                <article
+                    class="product-card"
+                    data-id="5"
+                    data-category="cold-drink">
+
+                    <button
+                        class="wishlist-btn"
+                        aria-label="Add Cold Coffee to wishlist">
+
+                        <i class="bx bx-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="img/p5.png"
+                        alt="Cold Coffee">
+
+                    <h3>
+                        Cold Coffee
+                    </h3>
+
+                    <div class="rating">
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                    </div>
+
+                    <div class="content">
+
+                        <span class="price">
+                            $32
+                        </span>
+
+                        <button class="add-cart">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 6 -->
+
+                <article
+                    class="product-card"
+                    data-id="6"
+                    data-category="coffee">
+
+                    <button
+                        class="wishlist-btn"
+                        aria-label="Add Cafe Latte to wishlist">
+
+                        <i class="bx bx-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="img/p6.png"
+                        alt="Cafe Latte">
+
+                    <h3>
+                        Cafe Latte
+                    </h3>
+
+                    <div class="rating">
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star-half"></i>
+                    </div>
+
+                    <div class="content">
+
+                        <span class="price">
+                            $27
+                        </span>
+
+                        <button class="add-cart">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CUSTOMERS
+        ========================== -->
+
+        <section class="customers" id="customers">
+
+            <div class="heading">
+
+                <span class="section-subtitle">
+                    Testimonials
+                </span>
+
+                <h2>
+                    What Our Customers Say
+                </h2>
+
+            </div>
+
+
+            <div class="customers-container">
+
+
+                <!-- Customer 1 -->
+
+                <article class="customer-box">
+
+                    <div class="stars">
+
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star-half"></i>
+
+                    </div>
+
+                    <p>
+                        Amazing coffee and excellent service.
+                        The Americano was fresh and delicious.
+                    </p>
+
+                    <h3>
+                        Yasin Arafat
+                    </h3>
+
+                    <img
+                        src="img/rev1.jpg"
+                        alt="Customer Yasin">
+
+                </article>
+
+
+                <!-- Customer 2 -->
+
+                <article class="customer-box">
+
+                    <div class="stars">
+
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+
+                    </div>
+
+                    <p>
+                        I really enjoyed the cappuccino.
+                        The website is also simple and easy to use.
+                    </p>
+
+                    <h3>
+                        Sarah Khan
+                    </h3>
+
+                    <img
+                        src="img/rev2.jpg"
+                        alt="Customer Sarah">
+
+                </article>
+
+
+                <!-- Customer 3 -->
+
+                <article class="customer-box">
+
+                    <div class="stars">
+
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star"></i>
+                        <i class="bx bxs-star-half"></i>
+
+                    </div>
+
+                    <p>
+                        Great selection of coffee products.
+                        I especially loved the cold coffee.
+                    </p>
+
+                    <h3>
+                        Rahul Kumar
+                    </h3>
+
+                    <img
+                        src="img/rev3.jpg"
+                        alt="Customer Rahul">
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-box">
+
+            <h2>
+                Coffee Shop
+            </h2>
+
+            <p>
+                Premium coffee, delicious drinks and
+                quality service for every coffee lover.
+            </p>
+
+            <div class="social">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="bx bxl-facebook"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="bx bxl-twitter"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="bx bxl-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="TikTok">
+                    <i class="bx bxl-tiktok"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>
+                Support
+            </h3>
+
+            <ul>
+                <li>
+                    <a href="#products">Products</a>
+                </li>
+
+                <li>
+                    <a href="#">Help & Support</a>
+                </li>
+
+                <li>
+                    <a href="#">Return Policy</a>
+                </li>
+
+                <li>
+                    <a href="#">Terms Of Use</a>
+                </li>
+            </ul>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <ul>
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#products">Products</a>
+                </li>
+
+                <li>
+                    <a href="#customers">Customers</a>
+                </li>
+            </ul>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>
+                Contact
+            </h3>
+
+            <div class="contact">
+
+                <span>
+                    <i class="bx bxs-map"></i>
+                    New York City, USA
+                </span>
+
+                <span>
+                    <i class="bx bxs-phone"></i>
+                    +1 444 744 8444
+                </span>
+
+                <span>
+                    <i class="bx bxs-envelope"></i>
+                    coffee@shop.com
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         CART SIDEBAR
+    ========================== -->
+
+    <aside class="cart">
+
+        <div class="cart-header">
+
+            <h2>
+                Your Cart
+            </h2>
+
+            <i
+                class="bx bx-x"
+                id="close-cart">
+            </i>
+
+        </div>
+
+
+        <div class="cart-content">
+            <!-- JavaScript inserts cart items -->
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>
+                    Total:
+                </span>
+
+                <span class="total-price">
+                    $0.00
+                </span>
+
+            </div>
+
+            <button class="checkout-btn">
+                Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================
+         WISHLIST SIDEBAR
+    ========================== -->
+
+    <aside class="wishlist">
+
+        <div class="wishlist-header">
+
+            <h2>
+                My Wishlist
+            </h2>
+
+            <i
+                class="bx bx-x"
+                id="close-wishlist">
+            </i>
+
+        </div>
+
+
+        <div class="wishlist-content">
+            <!-- JavaScript inserts wishlist items -->
+        </div>
+
+    </aside>
+
+
+    <!-- =========================
+         OVERLAY
+    ========================== -->
+
+    <div class="overlay"></div>
+
+
+    <!-- Copyright -->
+
+    <div class="copyright">
+
+        <p>
+            &#169; 2026 CoffeeWeb. All Rights Reserved.
+        </p>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
